@@ -1,0 +1,7 @@
+Export Streamer.bot non genere.
+
+Ce fichier est un emplacement reserve.
+
+Pour creer le vrai import, configure l'action dans Streamer.bot puis exporte-la depuis le bouton Export de l'application.
+
+Ne colle jamais ici un export contenant un token Cider, un token OAuth, un webhook Discord prive ou une autre valeur sensible.

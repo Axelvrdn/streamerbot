@@ -1,0 +1,14 @@
+.env
+*.local
+secrets.*
+tokens.*
+*.token
+*.secret
+
+# Exports temporaires ou privés Streamer.bot
+*.private.import.txt
+*.local.import.txt
+
+# Systèmes
+.DS_Store
+Thumbs.db
